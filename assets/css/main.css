@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+body {
+  background-color: #a28089;
+  color: white;
+}
+
+.questions {
+  width: 40%;
+  padding: 20px;
+  margin: 100px auto;
+  background-color: #ffa8b752;
+  border-radius: 18px;
+}
+
+.loginform {
+  width: 40%;
+  padding: 20px;
+  margin: 100px auto;
+  background-color: #ffa8b752;
+  border-radius: 18px;
+}
+
+.signform {
+  width: 40%;
+  padding: 20px;
+  margin: 100px auto;
+  background-color: #ffa8b752;
+  border-radius: 18px;
+}
+
+.ask {
+  width: 80%;
+  padding: 10px;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.login {
+  width: 80%;
+  padding: 10px;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.sign {
+  width: 80%;
+  padding: 10px;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.tozih {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.btns {
+  width: 75%;
+  padding: 8px 12px;
+  align-items: center;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+
+.haveaccount,
+.noaccount {
+  width: 200px;
+  height: 40px;
+  font-size: 14px;
+  padding: 8px 12px;
+  background-color: bisque;
+  color: gray;
+  border-radius: 12px;
+  border: none;
+  transition: 400ms;
+}
+
+.haveaccount:hover {
+  width: 230px;
+  height: 45px;
+  background-color: rgb(255, 211, 156);
+  color: black;
+  border-radius: 8px;
+}
+
+.noaccount:hover {
+  width: 230px;
+  height: 45px;
+  background-color: rgb(255, 211, 156);
+  color: black;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  width: 100%;
+  height: 35px;
+  padding: 6px 20px;
+  border-radius: 20px;
+  background-color: white;
+  border: none;
+}
+
+input:focus {
+  outline: none; /* خط پیش‌فرض حذف می‌شود */
+  border: 2px solid #4caf50; /* مثلا رنگ سبز هنگام فوکوس */
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5); /* می‌توانی سایه بدهی */
+}
+
+.custom-checkbox input {
+  display: none;
+  position: absolute;
+}
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  user-select: none;
+}
+
+.custom-checkbox .checkmark {
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+  border: 2px solid #555;
+  border-radius: 4px;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.custom-checkbox input:checked + .checkmark {
+  background-color: #4caf50;
+  border-color: #4caf50;
+}
+
+.custom-checkbox .checkmark::after {
+  content: "";
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  display: none;
+}
+
+.custom-checkbox input:checked + .checkmark::after {
+  display: block;
+}
+
+.submit {
+  display: block;
+  width: 100px;
+  height: 40px;
+  border-radius: 12px;
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  border: none;
+  margin: 20px auto !important;
+  cursor: pointer;
+  transition: 400ms;
+}
+
+.submit:hover {
+  background-color: #39833c;
+}
+
+.gotohome{
+    display: block;
+    margin: auto;
+}
